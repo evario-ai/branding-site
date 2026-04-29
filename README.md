@@ -1,42 +1,27 @@
-# sv
+# evario.ai
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Intelligent data agents for enterprise.
 
-## Creating a project
+We build AI agents that connect to your SAP systems — SAP Business One and SAP S/4HANA Cloud — helping organizations reduce costs and improve operational efficiency through natural language interaction with their business data.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## About
 
-```sh
-# create a new project
-npx sv create my-app
-```
+evario.ai is an early-stage product focused on enterprise data agents. Our agents understand business context, bridge the gap between complex ERP systems and the people who rely on them, and turn cumbersome workflows into streamlined operations.
 
-To recreate this project with the same configuration:
+## Website
 
-```sh
-# recreate this project
-npx sv@0.15.1 create --template minimal --types ts --no-install .
-```
+The branding site is live at [evario.ai](https://evario.ai) and deployed on Cloudflare Pages.
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Development
 
 ```sh
+npm install
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
 
-## Building
-
-To create a production version of your app:
+## Build & Deploy
 
 ```sh
 npm run build
+npx wrangler pages deploy build --project-name branding-site
 ```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
