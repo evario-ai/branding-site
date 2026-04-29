@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-violet-950: #1e0638;
+	--color-violet-900: #2e1065;
+	--color-violet-800: #3b0764;
+	--color-violet-700: #4c1d95;
+	--color-violet-600: #7c3aed;
+	--color-violet-500: #8b5cf6;
+	--color-violet-400: #a78bfa;
+	--color-violet-300: #c4b5fd;
+	--color-violet-200: #ddd6fe;
+	--color-violet-100: #ede9fe;
+	--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
